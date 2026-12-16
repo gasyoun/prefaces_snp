@@ -6,13 +6,13 @@ Per-page files: `snpprefNN.md`. Index: [README.md](https://github.com/gasyoun/pr
 
 ## Contents
 
-- [Page 01 — Mādhavanidāna Title Page (vol. 1)](#page-01-mādhavanidāna-title-page-vol-1)
-- [Page 02 — Partial contents (vol. 1)](#page-02-partial-contents-vol-1)
-- [Page 03 — Appendix 4 Introduction, 1 (vol. 1)](#page-03-appendix-4-introduction-1-vol-1)
-- [Page 04 — Introduction, 2 (vol. 1)](#page-04-introduction-2-vol-1)
-- [Page 05 — Preface to additions, 1 (vol. 2)](#page-05-preface-to-additions-1-vol-2)
-- [Page 06 — Preface to additions, 2 (vol. 2)](#page-06-preface-to-additions-2-vol-2)
-- [Page 07 — Preface to additions, 3 (vol. 2)](#page-07-preface-to-additions-3-vol-2)
+- [Page 01 — Mādhavanidāna Title Page (vol. 1)](#page-01--mādhavanidāna-title-page-vol-1)
+- [Page 02 — Partial contents (vol. 1)](#page-02--partial-contents-vol-1)
+- [Page 03 — Appendix 4 Introduction, 1 (vol. 1)](#page-03--appendix-4-introduction-1-vol-1)
+- [Page 04 — Introduction, 2 (vol. 1)](#page-04--introduction-2-vol-1)
+- [Page 05 — Preface to additions, 1 (vol. 2)](#page-05--preface-to-additions-1-vol-2)
+- [Page 06 — Preface to additions, 2 (vol. 2)](#page-06--preface-to-additions-2-vol-2)
+- [Page 07 — Preface to additions, 3 (vol. 2)](#page-07--preface-to-additions-3-vol-2)
 
 ---
 
