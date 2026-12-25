@@ -1,4 +1,4 @@
-_Created: 23-07-2026 · Last updated: 05-09-2026_
+_Created: 25-12-2026 · Last updated: 25-12-2026_
 
 # Front matter — complete (English, source language)
 
