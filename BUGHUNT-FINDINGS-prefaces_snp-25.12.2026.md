@@ -28,7 +28,7 @@ Nightly bug hunt (MG ruling 26-09-2026: nightly, one repo, auto-fix HIGH). Scope
 
 - **Where:** [.githooks/secret_gate.py, line 26](https://github.com/gasyoun/prefaces_snp/blob/main/.githooks/secret_gate.py#L26) — `GATE_VERSION = "1.11.0"`; canon at [Uprava tools/secret_gate/secret_gate.py](https://github.com/gasyoun/Uprava/blob/main/tools/secret_gate/secret_gate.py) is `GATE_VERSION = "1.13.0"` (verified by on-disk diff this run: version line is the only divergence, `secret_rules.py` identical).
 - The installer contract ("do not hand-edit per repo — change the template there and re-run the installer", [secret-scan.yml](https://github.com/gasyoun/prefaces_snp/blob/main/.github/workflows/secret-scan.yml)) means this copy must track canon via the installer, not a hand edit. The gate still functions (all probes below ran clean), but two releases of measured pattern/gate fixes are not deployed here.
-- **Residual:** one GTD `@DO` row filed (owner MG) — re-run the canon installer for prefaces_snp. Report-only per the MEDIUM rule; no hand edits made.
+- **Residual:** routed to GTD (owner MG) — see Residuals below for the landing status of that row. Report-only per the MEDIUM rule; no hand edits made.
 
 ### LOW-1 — `scan_diff()` misreports line numbers on diffs that carry context lines
 
@@ -63,5 +63,5 @@ Nightly bug hunt (MG ruling 26-09-2026: nightly, one repo, auto-fix HIGH). Scope
 
 ## Residuals
 
-- GTD `@DO` (owner MG): re-run the canon secret-gate installer for this repo to lift v1.11.0 → v1.13.0 (MEDIUM-1). Link: this report.
+- GTD `@DO` (owner MG): re-run the canon secret-gate installer for this repo to lift v1.11.0 → v1.13.0 (MEDIUM-1). Landing status, recorded 25-12-2026: `gtd_mint_row.py` was attempted 3× and each landing bounded out tool-side (NOT LANDED at ~12 s of a 599 s budget; branch protection is not the cause — Uprava main has none on this plan and direct pushes land). The row is therefore NOT yet filed — the mint is idempotent, re-run it later; until then this line is the row's durable record.
 - None other — HIGH items closed in [PR #13](https://github.com/gasyoun/prefaces_snp/pull/13); MEDIUM/LOW items are report-only by ruling.
